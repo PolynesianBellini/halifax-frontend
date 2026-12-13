@@ -57,6 +57,8 @@ The production build is written to `dist/`.
 | `/` | Home page with a news slider and contact boxes |
 | `/about` | About page |
 | `/contact` | Contact page |
+| `/inspector` | Safety inspector visit page |
+| `/punish` | Safety warning page |
 | `/news/camilla` | Fire report article |
 | `/news/protect-yourself-from-scammers` | Scam protection article |
 | `/news/halifax-safety-week` | Safety week article |

@@ -30,6 +30,7 @@ const otherLanguages = computed(() => languages.filter((language) => language.co
         <RouterLink to="/">{{ t('navigation.home') }}</RouterLink>
         <RouterLink to="/about">{{ t('navigation.about') }}</RouterLink>
         <RouterLink to="/contact">{{ t('navigation.contact') }}</RouterLink>
+        <RouterLink to="/inspector">{{ t('navigation.inspectorVisit') }}</RouterLink>
       </div>
       <div class="language" role="group" :aria-label="t('navigation.language')">
         <button

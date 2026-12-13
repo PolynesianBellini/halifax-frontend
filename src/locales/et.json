@@ -4,6 +4,7 @@
     "home": "Avaleht",
     "about": "Meist",
     "contact": "Kontakt",
+    "inspectorVisit": "Ohutusinspektori külastus",
     "language": "Keel"
   },
   "home": {
@@ -83,6 +84,30 @@
         "body": "Kinnitatud kuupäevad, asukohad ja tegevuste üksikasjad saab lisada siia, kui need on teada."
       }
     }
+  },
+  "inspector": {
+    "title": "Ohutusinspektori külastus",
+    "imageAlt": "Ohutusinspektor ja tuletõrjeteenistuse sõiduk",
+    "description": "Ohutusinspektorid kontrollivad igapäevaselt erinevate hoonete, sealhulgas elu-, äri- ja tööstushoonete ohutust. Äri- ja tööstushooneid kontrollitakse nii regulaarselt kui pisteliselt etteteatamata kontrollidega. Eluhoonete kontrolli saab kokku leppida hoone omanik. Eluhooned kus elab rohkem kui 10 inimest peavad läbima kontrolli iga viie aasta tagant. Ohutusinspektorite avastatud puuduste kõrvaldamine on kohustuslik ja kõrvaldamata jätmine karistatav.",
+    "requestTitle": "Taotle ohutusinspektori külastust",
+    "fullName": "Täisnimi",
+    "address": "Aadress",
+    "telephone": "Telefoninumber",
+    "email": "E-post",
+    "reasonsTitle": "Taotluse põhjus:",
+    "reasonNewBuilding": "Uus hoone",
+    "reasonInitialVisit": "Esmane külastus",
+    "reasonPreventive": "Ennetav ohutuskontroll kodus, kus on eakas isik ja/või lapsed",
+    "reasonFollowUp": "Järelkontroll puuduste kõrvaldamise järel",
+    "reasonMajorRepairs": "Kontroll pärast suuremaid remonditöid või ehitust",
+    "reasonOther": "Muu",
+    "otherNotice": "Kui valisite muu, saatke põhjused e-posti aadressile",
+    "submit": "Saada taotlus"
+  },
+  "punish": {
+    "title": "MIS TEAGA VALESTI ON?",
+    "imageAlt": "Picardi meem",
+    "text": "SLAIDER ÜTLEB SULLE, ET SEE EI OLE PÄRIS PÄÄSTE-TEENISTUS. ÄRA MITTE MINGIL JUHUL SISSESTA ISIKLIKKE ANDMEID ÜHELGI JUHUSLIKUL VEEBILEHEL. EITSE TÄHTIS ON SEE, KUI SAAIT HOIATAB, ET SELL AVALDATAV TEENUS EI OLE PÄRIS"
   },
   "about": {
     "title": "Loodeterritooriumi tuletõrjeteenistus",

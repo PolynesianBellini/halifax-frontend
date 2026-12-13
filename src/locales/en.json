@@ -4,6 +4,7 @@
     "home": "Home",
     "about": "About us",
     "contact": "Contact",
+    "inspectorVisit": "Visit of inspector",
     "language": "Language"
   },
   "home": {
@@ -84,6 +85,30 @@
         "body": "Confirmed dates, locations and details of the activities can be added here when they are available."
       }
     }
+  },
+  "inspector": {
+    "title": "Safety inspector visit",
+    "imageAlt": "A safety inspector and fire service vehicle",
+    "description": "Safety inspectors conduct daily safety checks of various buildings, including residential, commercial, and industrial properties. Commercial and industrial buildings are subject to both regular inspections and unannounced spot checks. For residential buildings, inspections can be arranged by the building owner. Residential buildings housing more than 10 people must undergo an inspection every five years. It is mandatory to rectify any deficiencies identified by safety inspectors, and failure to do so is punishable.",
+    "requestTitle": "Request a visit from a safety inspector",
+    "fullName": "Full name",
+    "address": "Address",
+    "telephone": "Telephone number",
+    "email": "Email",
+    "reasonsTitle": "Reason for request:",
+    "reasonNewBuilding": "New building",
+    "reasonInitialVisit": "Initial visit",
+    "reasonPreventive": "Preventive safety inspection for a home with an elderly person and/or children",
+    "reasonFollowUp": "Follow-up inspection after the rectification of deficiencies",
+    "reasonMajorRepairs": "Inspection following major repairs or construction",
+    "reasonOther": "Other",
+    "otherNotice": "If you selected Other, please send email with reasons to",
+    "submit": "Send request"
+  },
+  "punish": {
+    "title": "WHAT IS WRONG WITH YOU?",
+    "imageAlt": "Picard meme",
+    "text": "SLIDER IS TELLING YOU THAT IT IS NOT REAL FIRE SERVICE. NEVER, ABSOLUTELY NEVER ENTER ANY DETAILS TO SOME RANDOM PAGE. ESPECIALLY ONE THAT IS WARNING YOU THAT SERVICE IT PROVIDES IS NOT REAL"
   },
   "about": {
     "title": "Fire Service of Northwest Territory",
