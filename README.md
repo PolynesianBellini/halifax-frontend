@@ -1,55 +1,126 @@
-# halifax-frontend
+# Halifax Frontend
 
-This template should help get you started developing with Vue 3 in Vite.
+A multilingual Vue 3 website with a news-style home page, emergency and
+non-emergency contact links, and About and Contact pages.
 
-## Recommended IDE Setup
+> The application displays an explicit "NOT AN ACTUAL FIRE SERVICE PAGE"
+> notice. Its news content is sample material and must be reviewed and replaced
+> with verified content before publication.
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## Technology
 
-## Recommended Browser Setup
+- Vue 3 with `<script setup>` single-file components
+- TypeScript
+- Vite
+- Vue Router with HTML5 history mode
+- Vue I18n
+- npm
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+## Requirements
 
-## Type Support for `.vue` Imports in TS
+- Node.js `22.18.0` or later in the Node 22 line, or Node.js `24.12.0` or later
+- npm
 
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
+## Getting Started
 
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
+Install dependencies:
 
 ```sh
 npm install
 ```
 
-### Compile and Hot-Reload for Development
+Start the local development server:
 
 ```sh
 npm run dev
 ```
 
-### Type-Check, Compile and Minify for Production
+Vite prints the local URL in the terminal, normally
+`http://localhost:5173`.
+
+## Scripts
+
+| Command | Purpose |
+| --- | --- |
+| `npm run dev` | Start the Vite development server with hot reload |
+| `npm run build` | Run type checking and create a production build |
+| `npm run build-only` | Create a production build without the separate type check |
+| `npm run type-check` | Check Vue and TypeScript types |
+| `npm run preview` | Serve the production build locally |
+
+The production build is written to `dist/`.
+
+## Routes
+
+| URL | Page |
+| --- | --- |
+| `/` | Home page with a news slider and contact boxes |
+| `/about` | About page |
+| `/contact` | Contact page |
+| `/news/camilla` | Fire report article |
+| `/news/protect-yourself-from-scammers` | Scam protection article |
+| `/news/halifax-safety-week` | Safety week article |
+
+The routes are configured in `src/router/index.ts`. Article routes are generated
+from the article entries in `src/news.ts`.
+
+## Languages
+
+The site supports:
+
+- English (`en`) - default and fallback language
+- Estonian (`et`)
+
+The language selector is in `src/components/SiteHeader.vue`. Locale messages
+are stored in `src/locales/en.json` and `src/locales/et.json`. The active language is also applied to the document
+`lang` attribute in `src/i18n.ts`.
+
+Keep the same message keys in both locale files. If a key is missing,
+Vue I18n falls back to English.
+
+## Managing News Articles
+
+News definitions are in `src/news.ts`. Each article has:
+
+- `key`: the locale message key and article identifier
+- `slug`: the URL path segment
+- `image`: an imported image asset
+
+To add an article:
+
+1. Import or add the image under `src/assets/`.
+2. Add a matching entry to `src/news.ts`.
+3. Add matching `news.articles.<key>` messages to every locale file.
+4. Update `src/views/NewsView.vue` if the article needs layout beyond the
+   standard title, summary, and body.
+
+The home-page slider automatically includes articles from `src/news.ts`. The
+slider pauses for reduced-motion preferences and can be controlled manually.
+
+## Development Configuration
+
+Vite configuration is in `vite.config.ts`. The `@` import alias points to
+`src/`.
+
+For example:
+
+```ts
+import HomeView from '@/views/HomeView.vue'
+```
+
+[VS Code](https://code.visualstudio.com/) with the
+[Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar)
+extension is recommended. Volar provides Vue-aware TypeScript support; the
+project uses `vue-tsc` for type checking.
+
+## Production Deployment
+
+Run:
 
 ```sh
 npm run build
 ```
 
-### Routes and deployment
-
-The home page is at `/`, About us at `/about`, and Contact at `/contact`. The
-app uses Vue Router's HTML5 history mode, so production hosting must serve
-`index.html` for requests that do not match a static file.
-
-### Languages
-
-The header language selector switches between English (`en`), Estonian (`et`)
-and Spanish (`es`). English is the default and fallback language. Translation
-messages live in `src/locales/`; add matching keys to each language file when
-adding text.
+Deploy the contents of `dist/`. Because the app uses Vue Router HTML5 history
+mode, the host must rewrite requests for application routes to `index.html`
+unless the request matches an existing static file.

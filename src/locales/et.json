@@ -7,6 +7,22 @@
     "language": "Keel"
   },
   "home": {
+    "sliderLabel": "Esiletõstetud uudised",
+    "pauseSlider": "Peata",
+    "playSlider": "Esita",
+    "nextSlide": "Järgmine slaid",
+    "previousSlide": "Eelmine slaid",
+    "nonEmergency": "Infotelefon",
+    "updatesLabel": "Juhtumiuuendused",
+    "currentCallouts": "Praegused väljakutsed",
+    "calloutsNotice": "FSNT-i lahendatavaid väljakutseid avaldatakse viivitusega ja ilma täpsete detailideta. Operatsioonide büroo võib vajadusel anda korralduse sündmus siin mitte avaldada",
+    "oldTownCallout": "OLD TOWN: aste 3, elanik teatas suitsulõhnast",
+    "northPointCallout": "NORTH POINT: aste 1, paluti abi kiirabile",
+    "ashburyCalloutDetail": ", töötaja teatas ohtliku aine lekkest",
+    "fourCourtsCallout": "FOUR COURTS: aste 1, loomatalitaja palus redelautot jälle puu otsa roninud binturongi kätte saamiseks",
+    "warnings": "Hoiatused",
+    "ashburyWarning": "ASHBURY: ohtlike materjalidega seotud juhtum Norton Streeti firmas. Väldige piirkonda. Kui olete piirkonnas, sulgege aknad ja lülitage ventilatsioon välja.",
+    "snowWarning": "KOGU HALIFAXIS: ilmateade ennustab tugevat lumesadu neljapäeval ja reedel. Kui võimalik, vältige väljaminekut.",
     "title": "Valmis!",
     "intro": "Olete edukalt loonud projekti tööriistadega {vite} ja {vue}.",
     "documentationTitle": "Dokumentatsioon",
@@ -22,6 +38,51 @@
     "supportTitle": "Toetage Vue'd",
     "support": "Sõltumatu projektina toetub Vue jätkusuutlikkus kogukonna abile. Saate meid aidata, kui {sponsor}.",
     "sponsor": "hakkate sponsoriks"
+  },
+  "news": {
+    "latest": "Viimased uudised",
+    "imagePlaceholder": "Pildi kohatäide",
+    "readMore": "Loe uudist",
+    "backHome": "Tagasi avalehele",
+    "articles": {
+      "fireReport": {
+        "title": "Tulekahjude menetlusbüroo avaldas Camilla Gilruthi puiestee tulekahju lõpparuande",
+        "summary": "Menetlusbüroo leidis tõsiseid puudujääke hoone tuleohutuses ja vigu tulekahjule reageerimisel.",
+        "causeTitle": "Tulekahju põhjus",
+        "cause1": "Büroo uurimine tuvastas, et tulekahju sai alguse esimese korruse ühiskasutatavas tehnoruumis asuvast elektrijaotuskilbist. Kõige tõenäolisem süüteallikas oli kilbi elektririke, mis süütas lähedal asuvad põlevmaterjalid.",
+        "cause2": "Uurijad leidsid, et tuli levis ruumist kaugemale ebapiisavalt kaitstud tehnosüsteemide läbiviikude ja vertikaalsete tehnšahtide kaudu. See võimaldas suitsul ja kuumadel gaasidel kiiresti levida eluruumide korrustele ja ühistele evakuatsiooniteedele.",
+        "buildingSafetyTitle": "Hoone tuleohutuse puudused",
+        "buildingSafetyIntro": "Uurimine tuvastas hoone tuleohutuskorralduses mitu tõsist puudust, sealhulgas:",
+        "deficiencies": [
+          "Tuletõkkeuksed olid rikkis, ebapiisavalt hooldatud või ei sulgunud ega lukustunud korralikult.",
+          "Elektrikaablite ja tehnosüsteemide paigalduskohtade ümbruses puudus piisav tuletõke.",
+          "Hoone tuletõkkesektsioonide puudused võimaldasid tulel ja suitsul korruste vahel levida.",
+          "Tulekahjusignalisatsioon ei taganud kogu hoones piisavat hoiatuskatvust.",
+          "Mitmes üldkasutatavas ruumis puudus avariivalgustus ja valgustatud väljapääsumärgistus või need olid rikkis.",
+          "Evakuatsiooniteed olid takistatud ning üldkasutatavatesse ruumidesse oli ladustatud põlevmaterjale.",
+          "Puudusid piisavad tõendid regulaarsete tuleohutuskontrollide ja hoolduse kohta."
+        ],
+        "buildingSafetyConclusion": "Büroo järeldas, et need puudused aitasid oluliselt kaasa tule kiirele levikule ning mõjutasid tingimusi, millega puutusid kokku elanikud ja sündmuskohale saabunud tuletõrjujad.",
+        "responseReviewTitle": "Tuletõrjeteenistuse reageeringu hindamine",
+        "responseReview1": "Büroo uuris ka Halifaxi tuletõrjeteenistuse esialgseid tegevusi. Kuigi uurimine tuvastas varases operatiivses reageerimises puudusi, sealhulgas viivituse tõhusa sündmuskohal juhtimisstruktuuri loomisel ja lisajõudude taotlemisel, järeldati, et need puudused ei määranud nelja ohvri saatust.",
+        "responseReview2": "Juhtumi rekonstruktsioon, sealhulgas tulekahju eeldatav areng ja tingimused mõjutatud korterites, näitas, et isegi varasem reageerimise tõstmine 4. tasemele ja lisajõudude kiirem saabumine poleks võimaldanud tuletõrjujatel jõuda nelja elanikuni ja neid päästa enne, kui tingimused muutusid üleelamatuks.",
+        "responseReview3": "Büroo ei leidnud seega põhjuslikku seost tuvastatud esmase reageerimise puuduste ja nelja surmajuhtumi vahel. Sellest hoolimata märkis ta, et operatiivsed puudused vajavad parandamist.",
+        "recommendationsTitle": "Soovitused",
+        "recommendations1": "Uurimise tulemusena esitas tulekahjude menetlusbüroo soovitused nii elamute tuleohutuse kui ka tuletõrjeteenistuse protseduuride kohta. Nende hulka kuulusid vanemate korterelamute kontrolli tugevdamine, tulekaitsenõuete parem jõustamine, tuletõkkeuste ja alarmsüsteemide kohustuslik hooldus ning suurte elamupõlengute varaseks eskaleerimiseks mõeldud protseduuride muutmine.",
+        "recommendations2": "Halifaxi tuletõrjeteenistus teatas, et leiud vaadatakse sisemiselt läbi ning tuvastatud operatiivsed probleemid lahendatakse koolituse, sündmuskoha juhtimise protseduuride ja hädaolukorra mobiliseerimise korra muudatuste kaudu.",
+        "reportConclusion": "Raportis järeldatakse, et Camilla Gilruthi avenüü tulekahju oli tragöödia, kus paljastusid pikaajalised hooneohutuse puudused ning puudujäägid hädaolukorrale reageerimisel. Selles rõhutatakse, et samalaadse juhtumi ennetamine nõuab nii hooneomanike kui ka tuleohutuse eest vastutavate ametiasutuste tegevust."
+      },
+      "scammers": {
+        "title": "Kaitske end petturite eest",
+        "summary": "Olge ettevaatlik ootamatute kõnede, sõnumite ja külastuste suhtes, milles küsitakse raha või isikuandmeid.",
+        "body": "Kontrollige hoolikalt iga organisatsiooni esindajana esineva inimese isikut. Võtke organisatsiooniga ühendust ise leitud kontaktandmetel ning ärge jagage ootamatule helistajale paroole ega makseandmeid."
+      },
+      "safetyWeek": {
+        "title": "Tuletõrje- ja politseiteenistuse üritused Halifaxi ohutusnädalal",
+        "summary": "See Halifaxi ohutusnädala uudis käsitleb tuletõrje- ja politseiteenistuse tegevusi.",
+        "body": "Kinnitatud kuupäevad, asukohad ja tegevuste üksikasjad saab lisada siia, kui need on teada."
+      }
+    }
   },
   "about": {
     "title": "Loodeterritooriumi tuletõrjeteenistus",

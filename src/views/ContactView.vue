@@ -5,14 +5,14 @@
 
     <section class="emergency-contact">
       <h2>{{ $t('contact.emergencyTitle') }}</h2>
-      <p>
-        <strong>{{ $t('contact.emergencyQuestion') }}</strong>
-        {{ $t('contact.emergencyWarning') }}
-      </p>
-      <div class="emergency-number">
-        <span>{{ $t('contact.emergencyNumber') }}</span>
-        <a href="tel:000">000</a>
-        <p>{{ $t('contact.availability') }}</p>
+      <div class="alert-danger">
+        <h3>{{ $t('contact.emergencyQuestion') }}</h3>
+        <p>{{ $t('contact.emergencyWarning') }}</p>
+        <div class="emergency-number">
+          <span class="emergency-number-label">{{ $t('contact.emergencyNumber') }}</span>
+          <a href="tel:000">000</a>
+          <p>{{ $t('contact.availability') }}</p>
+        </div>
       </div>
       <p>{{ $t('contact.generalEnquiries') }}</p>
       <p>
@@ -92,3 +92,49 @@
     </section>
   </div>
 </template>
+
+<style scoped>
+.emergency-contact > p strong {
+  font-weight: 700;
+}
+
+.alert-danger {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border: 1px solid #f5c2c7;
+  border-radius: 0.375rem;
+  background-color: #f8d7da;
+  color: #842029;
+}
+
+.alert-danger h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.alert-danger > p {
+  margin-bottom: 0.75rem;
+}
+
+.emergency-number {
+  text-align: center;
+}
+
+.emergency-number-label {
+  display: block;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.emergency-number a {
+  display: inline-block;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.emergency-number p {
+  margin-top: 0.25rem;
+}
+</style>

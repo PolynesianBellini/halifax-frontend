@@ -2,14 +2,20 @@
 import { computed } from 'vue'
 import { RouterLink } from 'vue-router'
 import { useI18n } from 'vue-i18n'
-import logo from '../assets/FSNT_logo.png'
+import defaultLogo from '../assets/FSNT_logo.png'
+import estonianLogo from '../assets/FSNT_logo_ET.png'
 
 const { locale, t } = useI18n({ useScope: 'global' })
+const logo = computed(() => {
+  if (locale.value === 'et') return estonianLogo
+  return defaultLogo
+})
 const languages = [
   { code: 'en', name: 'English' },
-  { code: 'es', name: 'Español' },
   { code: 'et', name: 'Eesti' },
 ] as const
+const notice =
+  'NOT AN ACTUAL FIRE SERVICE PAGE **** NO ES UNA PÁGINA OFICIAL DEL SERVICIO DE BOMBEROS **** SEE EI OLE PÄRISELT EKSISTEERIV PÄÄSTETEENISTUS ****'
 const otherLanguages = computed(() => languages.filter((language) => language.code !== locale.value))
 </script>
 
@@ -36,6 +42,12 @@ const otherLanguages = computed(() => languages.filter((language) => language.co
         >{{ language.code.toUpperCase() }}</button>
       </div>
     </nav>
+
+    <div class="ticker" role="note">
+      <div class="ticker-track">
+        <span v-for="n in 2" :key="n" :aria-hidden="n === 2 ? 'true' : undefined">{{ notice }}</span>
+      </div>
+    </div>
   </header>
 </template>
 
@@ -88,8 +100,39 @@ nav button {
   transition: 0.4s;
 }
 
-nav a.router-link-exact-active {
-  font-weight: 600;
+.ticker {
+  overflow: hidden;
+  background-color: #b00020;
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.ticker-track {
+  display: flex;
+  width: max-content;
+  animation: ticker-slide 30s linear infinite;
+}
+
+.ticker-track span {
+  padding: 0.25rem 0.5rem;
+  font-weight: 900;
+}
+
+@keyframes ticker-slide {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track {
+    animation: none;
+  }
 }
 
 @media (hover: hover) {

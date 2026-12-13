@@ -7,6 +7,22 @@
     "language": "Language"
   },
   "home": {
+    "sliderLabel": "Featured news",
+    "pauseSlider": "Pause",
+    "playSlider": "Play",
+    "nextSlide": "Next slide",
+    "previousSlide": "Previous slide",
+    "nonEmergency": "Non-emergency",
+    "updatesLabel": "Incident updates",
+    "currentCallouts": "Current callouts",
+    "calloutsNotice": "Incidents FSNT is attending are published with time delay and without specific details. Bureau of Operations may order the event to be not published here",
+    "oldTownCallout": "OLD TOWN: level 3, resident reported smell of smoke",
+    "northPointCallout": "NORTH POINT: level 1, request of assistance for ambulance",
+    "ashburyCalloutDetail": ", an employee reported a leak of a hazardous substance",
+    "fourCourtsCallout": "FOUR COURTS: level 1, an animal keeper requested a ladder truck to retrieve a binturong that had climbed up a tree again",
+    "warnings": "Warnings",
+    "ashburyWarning": "ASHBURY: incident involving hazardous materials at a business on Norton Street. Avoid the area. If you are in the area, close your windows and turn off ventilation.",
+    "snowWarning": "HALIFAX CITYWIDE: the weather forecast predicts heavy snowfall for Thursday and Friday. Avoid going outside if possible.",
     "title": "You did it!",
     "intro": "You’ve successfully created a project with {vite} + {vue}.",
     "documentationTitle": "Documentation",
@@ -22,6 +38,52 @@
     "supportTitle": "Support Vue",
     "support": "As an independent project, Vue relies on community backing for its sustainability. You can help us by {sponsor}.",
     "sponsor": "becoming a sponsor"
+  },
+  "news": {
+    "latest": "Latest news",
+    "imagePlaceholder": "Image placeholder",
+    "readMore": "Read article",
+    "backHome": "Back to home",
+    "articles": {
+      "fireReport": {
+        "title": "Fire Investigation Bureau published final report on Camilla Gilruth Avenue fire",
+        "summary": "The Fire Investigation Bureau of the Halifax Fire Service has published its investigation report into the fatal fire at an older apartment complex on Camilla Gilruth Avenue, which claimed the lives of four residents.",
+        "body": "The fire was reported at 22:14 on 18 October, with the first fire appliances dispatched one minute later. The first crews arrived at 22:22 and reported a rapidly developing fire involving multiple floors of the residential building. Following an initial assessment of the incident, the response was quickly escalated to Level 4, the highest operational response level used by the Northwest Territory Fire Service, at 22:29.\n\nAdditional firefighting crews, aerial appliances, specialist rescue teams and senior command personnel were subsequently mobilised. Firefighters brought the fire under control after an extensive operation at the scene. Crews from South Ferry, Four Courts, Old Town, Kingsway, Central Exchange, North Point, Westhaven, Black Hill, Midtown, Crestwood and East Market stations participated in operation.",
+        "causeTitle": "Cause of the fire",
+        "cause1": "The Bureau's investigation determined that the fire originated in an electrical distribution cabinet in a ground-floor communal service room. The most likely ignition source was an electrical fault within the cabinet, which ignited nearby combustible materials.",
+        "cause2": "Investigators found that the fire had spread beyond the room through inadequately protected service penetrations and vertical utility shafts. This allowed smoke and hot gases to travel rapidly into residential floors and common escape routes.",
+        "buildingSafetyTitle": "Building safety deficiencies",
+        "buildingSafetyIntro": "The investigation identified several serious deficiencies in the building's fire safety arrangements, including:",
+        "deficiencies": [
+          "Fire doors that were either defective, improperly maintained or unable to close and latch correctly.",
+          "Inadequate fire stopping around electrical cables and utility installations.",
+          "Deficiencies in the building's compartmentation, allowing fire and smoke to spread between floors.",
+          "A fire alarm system that did not provide adequate warning coverage throughout the building.",
+          "Emergency lighting and illuminated exit signage that were missing or defective in several common areas.",
+          "Obstructed escape routes and combustible materials stored in communal areas.",
+          "Insufficient evidence of regular fire safety inspections and maintenance."
+        ],
+        "buildingSafetyConclusion": "The Bureau concluded that these deficiencies significantly contributed to the speed at which the fire spread and the conditions encountered by residents and responding firefighters.",
+        "responseReviewTitle": "Review of the fire service response",
+        "responseReview1": "The Bureau also examined the initial actions taken by the Halifax Fire Service. Although the investigation found shortcomings in the early operational response, including delays in establishing an effective incident command structure and requesting additional resources, it concluded that these failures did not determine the outcome for the four victims.",
+        "responseReview2": "A reconstruction of the incident, including the estimated fire development and conditions inside the affected apartments, indicated that even an earlier escalation to Level 4 and a more rapid deployment of additional resources would not have enabled firefighters to reach and rescue the four residents before conditions became unsurvivable.",
+        "responseReview3": "The Bureau therefore found no causal link between the identified initial response deficiencies and the four fatalities. Nevertheless, it stated that the operational shortcomings required corrective action.",
+        "recommendationsTitle": "Recommendations",
+        "recommendations1": "Following the investigation, the Fire Investigation Bureau issued recommendations concerning both residential fire safety and fire service procedures. These included strengthened inspections of older apartment buildings, improved enforcement of fire protection requirements, mandatory maintenance of fire doors and alarm systems, and revised procedures for the early escalation of major residential fires.",
+        "recommendations2": "The Halifax Fire Service stated that the findings would be reviewed internally and that the identified operational issues would be addressed through changes to training, incident command procedures and emergency mobilisation arrangements.",
+        "reportConclusion": "The report concludes that the Camilla Gilruth Avenue fire was a tragedy in which longstanding building safety deficiencies were exposed, alongside shortcomings in the emergency response. It emphasises that preventing another incident of this nature requires action from both building owners and the authorities responsible for fire safety."
+      },
+      "scammers": {
+        "title": "Protect yourself from scammers",
+        "summary": "Be cautious of unexpected calls, messages or visits that request money or personal information.",
+        "body": "Take time to verify the identity of anyone claiming to represent an organization. Contact the organization using contact details you have found independently, and do not share passwords or payment details with an unsolicited caller."
+      },
+      "safetyWeek": {
+        "title": "Fire Service and Police Service events during Halifax Safety Week",
+        "summary": "Fire Service and Police Service activities are featured in this update about Halifax Safety Week.",
+        "body": "Confirmed dates, locations and details of the activities can be added here when they are available."
+      }
+    }
   },
   "about": {
     "title": "Fire Service of Northwest Territory",
